@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiafeng Huang is a lecturer at Shanghai University. His research interests include embodied intelligence, humanoid robotics, robot manipulation, event-based vision and robust localization.">
+  <title>Jiafeng Huang | Shanghai University</title>
+  <link rel="canonical" href="https://huangfeng95.github.io/">
+  <meta property="og:title" content="Jiafeng Huang | Shanghai University">
+  <meta property="og:description" content="Academic homepage of Jiafeng Huang, Shanghai University.">
+  <meta property="og:url" content="https://huangfeng95.github.io/">
+  <style>
+    :root {
+      --text: #222;
+      --muted: #555;
+      --link: #175b8d;
+      --line: #dedede;
+      --width: 980px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: #fff;
+      font-family: Arial, Helvetica, "Microsoft YaHei", sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #175b8d; outline-offset: 3px; }
+    .page { width: min(var(--width), calc(100% - 44px)); margin: 0 auto; }
+    .topbar {
+      min-height: 54px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .site-name { color: var(--text); font-size: 15px; font-weight: 700; white-space: nowrap; }
+    .nav { display: flex; align-items: center; flex-wrap: wrap; gap: 17px; font-size: 13px; }
+    .nav a { color: #444; }
+    .lang-button {
+      border: 0; padding: 0; background: transparent; color: var(--link);
+      font: inherit; cursor: pointer;
+    }
+    .profile {
+      display: grid;
+      grid-template-columns: 170px minmax(0, 1fr);
+      gap: 30px;
+      padding: 34px 0 27px;
+      align-items: start;
+    }
+    .portrait { width: 160px; height: 190px; object-fit: cover; object-position: center top; display: block; }
+    .portrait-placeholder {
+      width: 160px; height: 190px; display: flex; align-items: center; justify-content: center;
+      color: #777; background: #f4f4f4; border: 1px solid #e5e5e5; font-size: 13px;
+    }
+    h1 { font-size: 30px; line-height: 1.2; font-weight: 600; margin: 0 0 8px; letter-spacing: -.5px; }
+    h1 .cn-name { color: #555; font-size: 23px; font-weight: 400; margin-left: 7px; }
+    .position { margin: 0 0 12px; color: #444; }
+    .profile p { margin: 8px 0; }
+    .contact { margin-top: 13px !important; font-size: 14px; }
+    .contact a { margin-right: 13px; white-space: nowrap; }
+    .group-line { margin-top: 13px !important; color: #555; font-size: 14px; }
+    section { padding: 21px 0 19px; border-top: 1px solid var(--line); }
+    h2 {
+      font-size: 19px; line-height: 1.35; font-weight: 600;
+      margin: 0 0 13px; color: #222;
+    }
+    h3 { font-size: 15px; line-height: 1.45; font-weight: 600; margin: 0 0 4px; }
+    p { margin: 7px 0; }
+    .muted { color: var(--muted); }
+    .research-list { margin: 0; padding-left: 20px; }
+    .research-list li { margin: 4px 0; padding-left: 2px; }
+    .news-list { margin: 0; }
+    .news-item {
+      display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px;
+      padding: 5px 0;
+    }
+    .news-date { color: #555; font-size: 14px; white-space: nowrap; }
+    .pub-list { margin: 0; }
+    .pub {
+      display: grid; grid-template-columns: 142px minmax(0, 1fr); gap: 18px;
+      padding: 15px 0; border-bottom: 1px solid #e8e8e8;
+    }
+    .pub:last-child { border-bottom: 0; }
+    .pub.no-image { grid-template-columns: 1fr; }
+    .pub-image { width: 136px; height: 91px; object-fit: contain; object-position: center; display: block; }
+    .pub-image-link { display: block; align-self: start; }
+    .pub-image-link[hidden] { display: none; }
+    .image-caption { font-size: 10px; color: #777; line-height: 1.35; margin-top: 3px; }
+    .pub-title { font-size: 15px; line-height: 1.45; margin: 0 0 5px; font-weight: 600; }
+    .authors { font-size: 13px; color: #444; margin: 3px 0; }
+    .venue { font-size: 13px; color: #555; margin: 3px 0; }
+    .paper-links { font-size: 13px; margin-top: 5px; }
+    .paper-links a { margin-right: 10px; }
+    .funding-title { font-weight: 600; margin-bottom: 4px; }
+    .timeline { margin: 0; }
+    .timeline-item { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 14px; padding: 4px 0; }
+    .timeline-label { color: #555; }
+    .join-text { max-width: 830px; }
+    footer { border-top: 1px solid var(--line); margin-top: 8px; padding: 17px 0 28px; color: #777; font-size: 12px; }
+    body.en [lang="zh"] { display: none !important; }
+    body.zh [lang="en"] { display: none !important; }
+    body.zh { font-family: Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    body.zh h1 { letter-spacing: 0; }
+    @media (max-width: 680px) {
+      .page { width: min(100% - 30px, var(--width)); }
+      .topbar { align-items: flex-start; flex-direction: column; padding: 13px 0 11px; gap: 8px; }
+      .nav { gap: 11px 14px; }
+      .profile { grid-template-columns: 1fr; gap: 16px; padding-top: 24px; }
+      .portrait, .portrait-placeholder { width: 128px; height: 150px; }
+      h1 { font-size: 26px; }
+      h1 .cn-name { font-size: 20px; }
+      .pub { grid-template-columns: 105px minmax(0, 1fr); gap: 12px; }
+      .pub-image { width: 100px; height: 76px; }
+      .timeline-item { grid-template-columns: 1fr; gap: 0; padding: 5px 0; }
+      .news-item { grid-template-columns: 76px minmax(0, 1fr); gap: 9px; }
+    }
+    @media print {
+      .topbar, .lang-button { display: none; }
+      .page { width: 100%; }
+      section, .pub { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="en">
+  <div class="page">
+    <header class="topbar">
+      <a class="site-name" href="#top">Jiafeng Huang</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about"><span lang="en">About</span><span lang="zh">简介</span></a>
+        <a href="#research"><span lang="en">Research</span><span lang="zh">研究方向</span></a>
+        <a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a>
+        <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
+        <a href="#patents"><span lang="en">Patents</span><span lang="zh">专利</span></a>
+        <a href="#education"><span lang="en">Education</span><span lang="zh">教育经历</span></a>
+        <a href="#join"><span lang="en">Join us</span><span lang="zh">招生</span></a>
+        <button class="lang-button" id="language" type="button" aria-label="Switch language">中文</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="profile" id="about">
+        <div>
+          <img class="portrait" src="https://auto.shu.edu.cn/__local/4/DF/9E/814DC2EF0B8F74EB542D021DCAA_0C68E8A3_165CB.png" alt="Jiafeng Huang" onerror="this.outerHTML='<div class=&quot;portrait-placeholder&quot;>Jiafeng Huang</div>'">
+        </div>
+        <div>
+          <h1><span lang="en">Jiafeng Huang</span><span lang="zh">黄嘉锋</span><span class="cn-name" lang="en">黄嘉锋</span><span class="cn-name" lang="zh">Jiafeng Huang</span></h1>
+          <p class="position" lang="en">Lecturer, School of Mechatronic Engineering and Automation, Shanghai University<br>Researcher, SHU General Intelligent Robotics Research Institute</p>
+          <p class="position" lang="zh">上海大学机电工程与自动化学院，讲师<br>上大通用智能机器人研究院，研究员</p>
+          <p lang="en">I joined Shanghai University in July 2025. I received my undergraduate education in Software Engineering at Tongji University and pursued an integrated master's and doctoral program at the College of Computer Science and Technology, Tongji University, under the supervision of Prof. Shengjie Zhao and Prof. Lin Zhang. My research interests include embodied intelligence, robot learning, humanoid robotics, and robust robot perception.</p>
+          <p lang="zh">我于2025年7月入职上海大学机电工程与自动化学院，同时任职于上大通用智能机器人研究院。本科就读于同济大学软件工程专业，硕博连读就读于同济大学计算机科学与技术学院，师从赵生捷教授和张林教授。研究兴趣包括具身智能、机器人学习、人形机器人及鲁棒机器人感知。</p>
+          <p class="contact">
+            <a href="mailto:jiafenghuang@shu.edu.cn"><span lang="en">Email</span><span lang="zh">邮箱</span></a>
+            <a href="https://auto.shu.edu.cn/info/1351/84302.htm" target="_blank" rel="noopener"><span lang="en">University Profile</span><span lang="zh">学校主页</span></a>
+            <a href="https://github.com/huangfeng95" target="_blank" rel="noopener">GitHub</a>
+          </p>
+          <p class="group-line"><span lang="en">PATH Research Group — Perception, Action, Teleoperation, Humanoid Robotics</span><span lang="zh">PATH 课题组：Perception, Action, Teleoperation, Humanoid Robotics（感知、行动、遥操作与人形机器人）</span></p>
+        </div>
+      </div>
+
+      <section id="research">
+        <h2><span lang="en">Research Interests</span><span lang="zh">研究方向</span></h2>
+        <ul class="research-list">
+          <li><strong><span lang="en">Embodied Intelligence and Humanoid Robotics</span><span lang="zh">具身智能与人形机器人</span></strong><span lang="en"> — humanoid robot tour guidance, robot learning and teleoperation.</span><span lang="zh">——人形机器人导览、机器人学习与遥操作。</span></li>
+          <li><strong><span lang="en">Robot Manipulation</span><span lang="zh">机器人操作</span></strong><span lang="en"> — fine-grained tabletop manipulation.</span><span lang="zh">——精细桌面操作。</span></li>
+          <li><strong><span lang="en">Event-based Vision and Localization</span><span lang="zh">事件视觉与定位</span></strong><span lang="en"> — long-term robust localization with event cameras.</span><span lang="zh">——基于事件相机的长时鲁棒定位。</span></li>
+        </ul>
+      </section>
+
+      <section id="news">
+        <h2><span lang="en">News</span><span lang="zh">学术动态</span></h2>
+        <div class="news-list">
+          <div class="news-item"><div class="news-date">Dec. 2026</div><div lang="en">Our project on long-term robust visual localization with event cameras was funded by the Natural Science Foundation of Shanghai (Rising-Star Program).</div><div lang="zh">主持项目“事件相机退化感知置信度驱动的长时鲁棒视觉定位方法研究”获2026年度上海市自然科学基金（启明星计划）资助。</div></div>
+          <div class="news-item"><div class="news-date">Nov. 2026</div><div lang="en">My first-author paper <a href="https://doi.org/10.1145/3767308.3835591">DP²-NeRF</a> was published at ACM MM 2026.</div><div lang="zh">第一作者论文 <a href="https://doi.org/10.1145/3767308.3835591">DP²-NeRF</a> 发表于 ACM MM 2026。</div></div>
+          <div class="news-item"><div class="news-date">Aug. 2026</div><div lang="en">Our collaborative paper <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> appeared in IEEE Transactions on Intelligent Transportation Systems.</div><div lang="zh">合作论文 <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> 发表于 IEEE Transactions on Intelligent Transportation Systems。</div></div>
+          <div class="news-item"><div class="news-date">2026</div><div lang="en">Our collaborative paper <a href="https://arxiv.org/abs/2603.08240">SiMO</a> was published at ICLR 2026.</div><div lang="zh">合作论文 <a href="https://arxiv.org/abs/2603.08240">SiMO</a> 发表于 ICLR 2026。</div></div>
+          <div class="news-item"><div class="news-date">Oct. 2025</div><div lang="en">Our Chinese invention patent on 6-DoF robot pose estimation was granted (<a href="#patents">CN117058242B</a>).</div><div lang="zh">发明专利“一种6自由度机器人的位姿估计方法”获授权（<a href="#patents">CN117058242B</a>）。</div></div>
+          <div class="news-item"><div class="news-date">Jul. 2025</div><div lang="en">Joined the School of Mechatronic Engineering and Automation, Shanghai University, as a Lecturer.</div><div lang="zh">入职上海大学机电工程与自动化学院，担任讲师。</div></div>
+          <div class="news-item"><div class="news-date">2025</div><div lang="en">E²-VINS was published in <em>Applied Sciences</em>.</div><div lang="zh">论文 E²-VINS 发表于 <em>Applied Sciences</em>。</div></div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2><span lang="en">Selected Publications</span><span lang="zh">代表性论文</span></h2>
+        <p class="muted" style="font-size:13px" lang="en">My name is highlighted in bold.</p>
+        <p class="muted" style="font-size:13px" lang="zh">个人姓名以粗体标出。</p>
+        <div class="pub-list">
+          <article class="pub no-image">
+            <div>
+              <h3 class="pub-title">DP<sup>2</sup>-NeRF: Dual-Prior Probabilistic Neural Radiance Fields for Event-Guided Motion Deblurring</h3>
+              <p class="authors"><strong>Jiafeng Huang</strong>, Wenzhen Jia, Shilong Dong, Shengjie Zhao</p>
+              <p class="venue"><em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 3377–3385, 2026.</p>
+              <p class="paper-links"><a href="https://doi.org/10.1145/3767308.3835591" target="_blank" rel="noopener">Paper</a><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noopener"><span lang="en">Conference Program</span><span lang="zh">会议日程</span></a></p>
+            </div>
+          </article>
+          <article class="pub no-image">
+            <div>
+              <h3 class="pub-title">MSFormer: Multi-Scale Transformer With Hierarchical and Local Awareness for Traffic Flow Prediction</h3>
+              <p class="authors">Shilong Dong, Shengjie Zhao, <strong>Jiafeng Huang</strong>, Kenan Ye, Wenzhen Jia</p>
+              <p class="venue"><em>IEEE Transactions on Intelligent Transportation Systems</em>, 27(8), 9065–9077, 2026.</p>
+              <p class="paper-links"><a href="https://doi.org/10.1109/TITS.2026.3697968" target="_blank" rel="noopener">Paper</a><a href="https://dblp.org/rec/journals/tits/DongZHYJ26" target="_blank" rel="noopener">DBLP</a></p>
+            </div>
+          </article>
+          <article class="pub no-image">
+            <div><h3 class="pub-title">SiMO: Single-Modality-Operable Multimodal Collaborative Perception</h3><p class="authors">Jiageng Wen, Shengjie Zhao, Bing Li, <strong>Jiafeng Huang</strong>, Kenan Ye, Hao Deng</p><p class="venue">International Conference on Learning Representations (ICLR), 2026.</p><p class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d426a28d152f162f2f1ef3c84c759183-Abstract-Conference.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2603.08240" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/dempsey-wen/SiMO" target="_blank" rel="noopener">Code</a></p></div>
+          </article>
+          <article class="pub">
+            <a class="pub-image-link" href="https://mdpi-res.com/applsci/applsci-15-01314/article_deploy/html/images/applsci-15-01314-g001-550.jpg" target="_blank" rel="noopener"><img class="pub-image" src="https://mdpi-res.com/applsci/applsci-15-01314/article_deploy/html/images/applsci-15-01314-g001-550.jpg" alt="E2-VINS system overview, Figure 1" loading="lazy" onerror="this.closest('article').classList.add('no-image');this.parentElement.hidden=true"></a>
+            <div><h3 class="pub-title">E²-VINS: An Event-Enhanced Visual–Inertial SLAM Scheme for Dynamic Environments</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Lin Zhang</p><p class="venue"><em>Applied Sciences</em>, 15(3), 1314, 2025.</p><p class="paper-links"><a href="https://doi.org/10.3390/app15031314" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/EE-VINS/EE-VINS.html" target="_blank" rel="noopener">Project</a><a href="https://github.com/huangfeng95/EE-VINS" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 from the published paper · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
+          </article>
+          <article class="pub no-image">
+            <div><h3 class="pub-title">MF2former: Multi-Feature Fusion Transformer for Traffic Flow Prediction</h3><p class="authors">Zihan Zhang, Shengjie Zhao, Shilong Dong, <strong>Jiafeng Huang</strong>, Yuhang Wan, Wenzhen Jia, Hao Deng</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2025.</p><p class="paper-links"><a href="https://doi.org/10.1109/IJCNN64981.2025.11228834" target="_blank" rel="noopener">Paper</a></p></div>
+          </article>
+          <article class="pub">
+            <a class="pub-image-link" href="https://cslinzhang.github.io/MC-VEO/depth.png" target="_blank" rel="noopener"><img class="pub-image" src="https://cslinzhang.github.io/MC-VEO/depth.png" alt="MC-VEO published depth visualization" loading="lazy" onerror="this.closest('article').classList.add('no-image');this.parentElement.hidden=true"></a>
+            <div><h3 class="pub-title">MC-VEO: A Visual-Event Odometry With Accurate 6-DoF Motion Compensation</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Tianjun Zhang, Lin Zhang</p><p class="venue"><em>IEEE Transactions on Intelligent Vehicles</em>, 9(1), 1756–1767, 2024.</p><p class="paper-links"><a href="https://doi.org/10.1109/TIV.2023.3323378" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MC-VEO/MC-VEO.html" target="_blank" rel="noopener">Project &amp; Demo</a><a href="https://github.com/huangfeng95/mc-veo-buildconf" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Published result image · Source: project page</p></div>
+          </article>
+          <article class="pub no-image">
+            <div><h3 class="pub-title">An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks</h3><p class="authors"><strong>Jiafeng Huang</strong>, Tianjun Zhang, Shengjie Zhao, Lin Zhang, Yicong Zhou</p><p class="venue"><em>ACM Transactions on Multimedia Computing, Communications, and Applications</em>, 20(5), 2024.</p><p class="paper-links"><a href="https://doi.org/10.1145/3640465" target="_blank" rel="noopener">Paper</a></p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="patents">
+        <h2><span lang="en">Patents</span><span lang="zh">授权专利</span></h2>
+        <article>
+          <h3 lang="en">A Pose Estimation Method for a 6-DoF Robot</h3>
+          <h3 lang="zh">一种6自由度机器人的位姿估计方法</h3>
+          <p class="authors" lang="en">Shengjie Zhao, <strong>Jiafeng Huang</strong>, Lin Zhang</p>
+          <p class="authors" lang="zh">赵生捷、<strong>黄嘉锋</strong>、张林</p>
+          <p class="venue" lang="en">Chinese invention patent, ZL 202311030765.5 (CN117058242B). Assignee: Tongji University. Filed: August 15, 2023; granted: October 21, 2025.</p>
+          <p class="venue" lang="zh">中国发明专利，专利号：ZL 202311030765.5；授权公告号：CN117058242B。专利权人：同济大学。申请日：2023年8月15日；授权公告日：2025年10月21日。</p>
+          <p class="paper-links"><a href="https://patents.google.com/patent/CN117058242B/zh" target="_blank" rel="noopener"><span lang="en">Patent document</span><span lang="zh">专利文献</span></a></p>
+        </article>
+      </section>
+
+      <section id="funding">
+        <h2><span lang="en">Research Funding</span><span lang="zh">科研项目</span></h2>
+        <p class="funding-title" lang="en">Long-term Robust Visual Localization Driven by Degradation-Aware Confidence in Event Cameras</p>
+        <p class="funding-title" lang="zh">事件相机退化感知置信度驱动的长时鲁棒视觉定位方法研究</p>
+        <p class="muted" lang="en">2026 Basic Research Program · Natural Science Foundation of Shanghai (Rising-Star Program)</p>
+        <p class="muted" lang="zh">2026年度基础研究计划 · 上海市自然科学基金（启明星计划）</p>
+        <p><a href="https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20261214/1d597318ad084878a4248bd03961f91b.html" target="_blank" rel="noopener"><span lang="en">Official announcement</span><span lang="zh">官方立项通知</span></a></p>
+      </section>
+
+      <section id="education">
+        <h2><span lang="en">Education &amp; Appointments</span><span lang="zh">教育与工作经历</span></h2>
+        <div class="timeline">
+          <div class="timeline-item"><div class="timeline-label"><span lang="en">Since July 2025</span><span lang="zh">2025年7月至今</span></div><div><span lang="en">Lecturer, School of Mechatronic Engineering and Automation, Shanghai University.</span><span lang="zh">上海大学机电工程与自动化学院，讲师。</span></div></div>
+          <div class="timeline-item"><div class="timeline-label"><span lang="en">Current</span><span lang="zh">现任</span></div><div><span lang="en">Researcher, SHU General Intelligent Robotics Research Institute.</span><span lang="zh">上大通用智能机器人研究院，研究员。</span></div></div>
+          <div class="timeline-item"><div class="timeline-label"><span lang="en">Graduate Studies</span><span lang="zh">硕博连读</span></div><div><span lang="en">College of Computer Science and Technology, Tongji University. Advisors: Prof. Shengjie Zhao and Prof. Lin Zhang.</span><span lang="zh">同济大学计算机科学与技术学院，师从赵生捷教授和张林教授。</span></div></div>
+          <div class="timeline-item"><div class="timeline-label"><span lang="en">Undergraduate</span><span lang="zh">本科</span></div><div><span lang="en">Software Engineering, Tongji University.</span><span lang="zh">同济大学，软件工程专业。</span></div></div>
+        </div>
+      </section>
+
+      <section id="path">
+        <h2><span lang="en">PATH Research Group</span><span lang="zh">PATH 课题组</span></h2>
+        <p><strong>PATH</strong> — Perception, Action, Teleoperation, Humanoid Robotics.</p>
+        <p class="muted" lang="en">The group explores perception and action for intelligent robotic systems, with interests in humanoid robotics, robot manipulation and event-based perception.</p>
+        <p class="muted" lang="zh">课题组关注智能机器人系统中的感知与行动，研究方向包括人形机器人、机器人操作与事件视觉感知。</p>
+      </section>
+
+      <section id="service">
+        <h2><span lang="en">Academic Service</span><span lang="zh">学术服务</span></h2>
+        <p lang="en">Reviewer for conferences including CVPR, ICLR and ACM Multimedia, and journals including IEEE Transactions on Multimedia and IEEE Transactions on Circuits and Systems for Video Technology.</p>
+        <p lang="zh">担任 CVPR、ICLR、ACM Multimedia 等国际会议，以及 IEEE Transactions on Multimedia、IEEE Transactions on Circuits and Systems for Video Technology 等期刊审稿人。</p>
+      </section>
+
+      <section id="join">
+        <h2><span lang="en">Prospective Students</span><span lang="zh">硕士研究生招生</span></h2>
+        <div class="join-text">
+          <p lang="en">I welcome prospective master's students who are genuinely interested in robotics and AI, willing to work hard, and able to learn independently and explore challenging research questions. If you are interested in joining PATH, please email me with a brief introduction, your research interests and a CV (if available).</p>
+          <p lang="zh">欢迎对机器人与人工智能有浓厚兴趣、愿意刻苦钻研、具备自主学习能力的同学加入 PATH 课题组。欢迎通过邮件介绍个人背景和研究兴趣，并附上个人简历（如有）。</p>
+          <p lang="en">Admission requirements and available positions are subject to Shanghai University’s official policies.</p>
+          <p lang="zh">具体招生资格与名额以上海大学官方公布为准。</p>
+          <p><a href="mailto:jiafenghuang@shu.edu.cn">jiafenghuang@shu.edu.cn</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>© Jiafeng Huang · Shanghai University · PATH Research Group</footer>
+  </div>
+  <script>
+    const languageButton = document.getElementById('language');
+    function setLanguage(language) {
+      document.body.className = language;
+      document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en';
+      languageButton.textContent = language === 'zh' ? 'English' : '中文';
+      languageButton.setAttribute('aria-label', language === 'zh' ? 'Switch to English' : '切换中文');
+    }
+    const savedLanguage = new URLSearchParams(location.search).get('lang');
+    setLanguage(savedLanguage === 'zh' ? 'zh' : 'en');
+    languageButton.addEventListener('click', () => {
+      const nextLanguage = document.body.classList.contains('en') ? 'zh' : 'en';
+      setLanguage(nextLanguage);
+      const url = new URL(location.href);
+      url.searchParams.set('lang', nextLanguage);
+      try { history.replaceState(null, '', url); } catch (_) { /* Local-file previews still switch language. */ }
+    });
+  </script>
+</body>
+</html>
