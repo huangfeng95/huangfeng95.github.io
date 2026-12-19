@@ -53,9 +53,9 @@
       padding: 34px 0 27px;
       align-items: start;
     }
-    .portrait { width: 160px; height: 190px; object-fit: cover; object-position: center top; display: block; }
+    .portrait { width: 160px; height: 160px; object-fit: cover; object-position: center top; display: block; }
     .portrait-placeholder {
-      width: 160px; height: 190px; display: flex; align-items: center; justify-content: center;
+      width: 160px; height: 160px; display: flex; align-items: center; justify-content: center;
       color: #777; background: #f4f4f4; border: 1px solid #e5e5e5; font-size: 13px;
     }
     h1 { font-size: 30px; line-height: 1.2; font-weight: 600; margin: 0 0 8px; letter-spacing: -.5px; }
@@ -83,14 +83,13 @@
     .news-date { color: #555; font-size: 14px; white-space: nowrap; }
     .pub-list { margin: 0; }
     .pub {
-      display: grid; grid-template-columns: 142px minmax(0, 1fr); gap: 18px;
+      display: grid; grid-template-columns: 192px minmax(0, 1fr); gap: 18px;
       padding: 15px 0; border-bottom: 1px solid #e8e8e8;
     }
     .pub:last-child { border-bottom: 0; }
-    .pub.no-image { grid-template-columns: 1fr; }
-    .pub-image { width: 136px; height: 91px; object-fit: contain; object-position: center; display: block; }
+    .pub-image { width: 186px; height: 116px; object-fit: contain; object-position: center; display: block; }
     .pub-image-link { display: block; align-self: start; }
-    .pub-image-link[hidden] { display: none; }
+    .portrait-link { display: inline-block; }
     .image-caption { font-size: 10px; color: #777; line-height: 1.35; margin-top: 3px; }
     .pub-title { font-size: 15px; line-height: 1.45; margin: 0 0 5px; font-weight: 600; }
     .authors { font-size: 13px; color: #444; margin: 3px 0; }
@@ -112,7 +111,7 @@
       .topbar { align-items: flex-start; flex-direction: column; padding: 13px 0 11px; gap: 8px; }
       .nav { gap: 11px 14px; }
       .profile { grid-template-columns: 1fr; gap: 16px; padding-top: 24px; }
-      .portrait, .portrait-placeholder { width: 128px; height: 150px; }
+      .portrait, .portrait-placeholder { width: 128px; height: 128px; }
       h1 { font-size: 26px; }
       h1 .cn-name { font-size: 20px; }
       .pub { grid-template-columns: 105px minmax(0, 1fr); gap: 12px; }
@@ -126,6 +125,7 @@
       section, .pub { break-inside: avoid; }
     }
   </style>
+
 </head>
 <body class="en">
   <div class="page">
@@ -146,7 +146,7 @@
     <main id="top">
       <div class="profile" id="about">
         <div>
-          <img class="portrait" src="https://auto.shu.edu.cn/__local/4/DF/9E/814DC2EF0B8F74EB542D021DCAA_0C68E8A3_165CB.png" alt="Jiafeng Huang" onerror="this.outerHTML='<div class=&quot;portrait-placeholder&quot;>Jiafeng Huang</div>'">
+          <a class="portrait-link" href="https://auto.shu.edu.cn/info/1351/84302.htm" target="_blank" rel="noopener"><img class="portrait" src="assets/portrait.png" alt="Jiafeng Huang" referrerpolicy="no-referrer"></a>
         </div>
         <div>
           <h1><span lang="en">Jiafeng Huang</span><span lang="zh">黄嘉锋</span><span class="cn-name" lang="en">黄嘉锋</span><span class="cn-name" lang="zh">Jiafeng Huang</span></h1>
@@ -177,7 +177,7 @@
         <div class="news-list">
           <div class="news-item"><div class="news-date">Dec. 2026</div><div lang="en">Our project on long-term robust visual localization with event cameras was funded by the Natural Science Foundation of Shanghai (Rising-Star Program).</div><div lang="zh">主持项目“事件相机退化感知置信度驱动的长时鲁棒视觉定位方法研究”获2026年度上海市自然科学基金（启明星计划）资助。</div></div>
           <div class="news-item"><div class="news-date">Nov. 2026</div><div lang="en">My first-author paper <a href="https://doi.org/10.1145/3767308.3835591">DP²-NeRF</a> was published at ACM MM 2026.</div><div lang="zh">第一作者论文 <a href="https://doi.org/10.1145/3767308.3835591">DP²-NeRF</a> 发表于 ACM MM 2026。</div></div>
-          <div class="news-item"><div class="news-date">Aug. 2026</div><div lang="en">Our collaborative paper <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> appeared in IEEE Transactions on Intelligent Transportation Systems.</div><div lang="zh">合作论文 <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> 发表于 IEEE Transactions on Intelligent Transportation Systems。</div></div>
+          <div class="news-item"><div class="news-date">Aug. 2026</div><div lang="en">Our co-first-author paper <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> appeared in IEEE Transactions on Intelligent Transportation Systems.</div><div lang="zh">共同第一作者论文 <a href="https://doi.org/10.1109/TITS.2026.3697968">MSFormer</a> 发表于 IEEE Transactions on Intelligent Transportation Systems。</div></div>
           <div class="news-item"><div class="news-date">2026</div><div lang="en">Our collaborative paper <a href="https://arxiv.org/abs/2603.08240">SiMO</a> was published at ICLR 2026.</div><div lang="zh">合作论文 <a href="https://arxiv.org/abs/2603.08240">SiMO</a> 发表于 ICLR 2026。</div></div>
           <div class="news-item"><div class="news-date">Oct. 2025</div><div lang="en">Our Chinese invention patent on 6-DoF robot pose estimation was granted (<a href="#patents">CN117058242B</a>).</div><div lang="zh">发明专利“一种6自由度机器人的位姿估计方法”获授权（<a href="#patents">CN117058242B</a>）。</div></div>
           <div class="news-item"><div class="news-date">Jul. 2025</div><div lang="en">Joined the School of Mechatronic Engineering and Automation, Shanghai University, as a Lecturer.</div><div lang="zh">入职上海大学机电工程与自动化学院，担任讲师。</div></div>
@@ -187,41 +187,46 @@
 
       <section id="publications">
         <h2><span lang="en">Selected Publications</span><span lang="zh">代表性论文</span></h2>
-        <p class="muted" style="font-size:13px" lang="en">My name is highlighted in bold.</p>
-        <p class="muted" style="font-size:13px" lang="zh">个人姓名以粗体标出。</p>
+        <p class="muted" style="font-size:13px" lang="en">My name is highlighted in bold. * Equal contribution.</p>
+        <p class="muted" style="font-size:13px" lang="zh">个人姓名以粗体标出；* 表示共同第一作者。</p>
         <div class="pub-list">
-          <article class="pub no-image">
+          <article class="pub">
+            <a class="pub-image-link" href="assets/dp2-nerf.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/dp2-nerf.png" alt="DP²-NeRF qualitative comparison on Ev-DeblurCDAVIS, Figure 3" decoding="async" referrerpolicy="no-referrer" ></a>
             <div>
               <h3 class="pub-title">DP<sup>2</sup>-NeRF: Dual-Prior Probabilistic Neural Radiance Fields for Event-Guided Motion Deblurring</h3>
-              <p class="authors"><strong>Jiafeng Huang</strong>, Wenzhen Jia, Shilong Dong, Shengjie Zhao</p>
+              <p class="authors"><strong>Jiafeng Huang<sup>*</sup></strong>, Wenzhen Jia, Shilong Dong<sup>*</sup>, Shengjie Zhao</p>
               <p class="venue"><em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 3377–3385, 2026.</p>
-              <p class="paper-links"><a href="https://doi.org/10.1145/3767308.3835591" target="_blank" rel="noopener">Paper</a><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noopener"><span lang="en">Conference Program</span><span lang="zh">会议日程</span></a></p>
+              <p class="paper-links"><a href="https://doi.org/10.1145/3767308.3835591" target="_blank" rel="noopener">Paper</a><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noopener"><span lang="en">Conference Program</span><span lang="zh">会议日程</span></a></p><p class="image-caption">Figure 3 · Huang et al., ACM MM 2026 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
             </div>
           </article>
-          <article class="pub no-image">
+          <article class="pub">
+            <a class="pub-image-link" href="assets/msformer.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/msformer.png" alt="MSFormer architecture, Figure 2" decoding="async" referrerpolicy="no-referrer" ></a>
             <div>
               <h3 class="pub-title">MSFormer: Multi-Scale Transformer With Hierarchical and Local Awareness for Traffic Flow Prediction</h3>
-              <p class="authors">Shilong Dong, Shengjie Zhao, <strong>Jiafeng Huang</strong>, Kenan Ye, Wenzhen Jia</p>
+              <p class="authors">Shilong Dong<sup>*</sup>, Shengjie Zhao, <strong>Jiafeng Huang<sup>*</sup></strong>, Kenan Ye, Wenzhen Jia</p>
               <p class="venue"><em>IEEE Transactions on Intelligent Transportation Systems</em>, 27(8), 9065–9077, 2026.</p>
-              <p class="paper-links"><a href="https://doi.org/10.1109/TITS.2026.3697968" target="_blank" rel="noopener">Paper</a><a href="https://dblp.org/rec/journals/tits/DongZHYJ26" target="_blank" rel="noopener">DBLP</a></p>
+              <p class="paper-links"><a href="https://doi.org/10.1109/TITS.2026.3697968" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Ferris-W/MSFormer" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 2 · Dong et al., IEEE T-ITS 2026 · © IEEE</p>
             </div>
           </article>
-          <article class="pub no-image">
-            <div><h3 class="pub-title">SiMO: Single-Modality-Operable Multimodal Collaborative Perception</h3><p class="authors">Jiageng Wen, Shengjie Zhao, Bing Li, <strong>Jiafeng Huang</strong>, Kenan Ye, Hao Deng</p><p class="venue">International Conference on Learning Representations (ICLR), 2026.</p><p class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d426a28d152f162f2f1ef3c84c759183-Abstract-Conference.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2603.08240" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/dempsey-wen/SiMO" target="_blank" rel="noopener">Code</a></p></div>
+          <article class="pub">
+            <a class="pub-image-link" href="assets/simo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/simo.png" alt="SiMO: multimodal feature alignment and modality failures" decoding="async" referrerpolicy="no-referrer" ></a>
+            <div><h3 class="pub-title">SiMO: Single-Modality-Operable Multimodal Collaborative Perception</h3><p class="authors">Jiageng Wen, Shengjie Zhao, Bing Li, <strong>Jiafeng Huang</strong>, Kenan Ye, Hao Deng</p><p class="venue">International Conference on Learning Representations (ICLR), 2026.</p><p class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d426a28d152f162f2f1ef3c84c759183-Abstract-Conference.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2603.08240" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/dempsey-wen/SiMO" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 · Wen et al. · <a href="https://arxiv.org/html/2603.08240v1">arXiv</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div>
           </article>
           <article class="pub">
-            <a class="pub-image-link" href="https://mdpi-res.com/applsci/applsci-15-01314/article_deploy/html/images/applsci-15-01314-g001-550.jpg" target="_blank" rel="noopener"><img class="pub-image" src="https://mdpi-res.com/applsci/applsci-15-01314/article_deploy/html/images/applsci-15-01314-g001-550.jpg" alt="E2-VINS system overview, Figure 1" loading="lazy" onerror="this.closest('article').classList.add('no-image');this.parentElement.hidden=true"></a>
+            <a class="pub-image-link" href="assets/e2-vins.jpg" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/e2-vins.jpg" alt="E²-VINS system overview, Figure 1" decoding="async" referrerpolicy="no-referrer" ></a>
             <div><h3 class="pub-title">E²-VINS: An Event-Enhanced Visual–Inertial SLAM Scheme for Dynamic Environments</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Lin Zhang</p><p class="venue"><em>Applied Sciences</em>, 15(3), 1314, 2025.</p><p class="paper-links"><a href="https://doi.org/10.3390/app15031314" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/EE-VINS/EE-VINS.html" target="_blank" rel="noopener">Project</a><a href="https://github.com/huangfeng95/EE-VINS" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 from the published paper · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
           </article>
-          <article class="pub no-image">
-            <div><h3 class="pub-title">MF2former: Multi-Feature Fusion Transformer for Traffic Flow Prediction</h3><p class="authors">Zihan Zhang, Shengjie Zhao, Shilong Dong, <strong>Jiafeng Huang</strong>, Yuhang Wan, Wenzhen Jia, Hao Deng</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2025.</p><p class="paper-links"><a href="https://doi.org/10.1109/IJCNN64981.2025.11228834" target="_blank" rel="noopener">Paper</a></p></div>
+          <article class="pub">
+            <a class="pub-image-link" href="assets/mf2former.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mf2former.png" alt="MF2former architecture, Figure 2" decoding="async" referrerpolicy="no-referrer" ></a>
+            <div><h3 class="pub-title">MF2former: Multi-Feature Fusion Transformer for Traffic Flow Prediction</h3><p class="authors">Zihan Zhang, Shengjie Zhao, Shilong Dong, <strong>Jiafeng Huang</strong>, Yuhang Wan, Wenzhen Jia, Hao Deng</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2025.</p><p class="paper-links"><a href="https://doi.org/10.1109/IJCNN64981.2025.11228834" target="_blank" rel="noopener">Paper</a></p><p class="image-caption">Figure 2 · Zhang et al., IJCNN 2025 · © IEEE</p></div>
           </article>
           <article class="pub">
-            <a class="pub-image-link" href="https://cslinzhang.github.io/MC-VEO/depth.png" target="_blank" rel="noopener"><img class="pub-image" src="https://cslinzhang.github.io/MC-VEO/depth.png" alt="MC-VEO published depth visualization" loading="lazy" onerror="this.closest('article').classList.add('no-image');this.parentElement.hidden=true"></a>
+            <a class="pub-image-link" href="assets/mc-veo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mc-veo.png" alt="MC-VEO published depth visualization" decoding="async" referrerpolicy="no-referrer" ></a>
             <div><h3 class="pub-title">MC-VEO: A Visual-Event Odometry With Accurate 6-DoF Motion Compensation</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Tianjun Zhang, Lin Zhang</p><p class="venue"><em>IEEE Transactions on Intelligent Vehicles</em>, 9(1), 1756–1767, 2024.</p><p class="paper-links"><a href="https://doi.org/10.1109/TIV.2023.3323378" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MC-VEO/MC-VEO.html" target="_blank" rel="noopener">Project &amp; Demo</a><a href="https://github.com/huangfeng95/mc-veo-buildconf" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Published result image · Source: project page</p></div>
           </article>
-          <article class="pub no-image">
-            <div><h3 class="pub-title">An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks</h3><p class="authors"><strong>Jiafeng Huang</strong>, Tianjun Zhang, Shengjie Zhao, Lin Zhang, Yicong Zhou</p><p class="venue"><em>ACM Transactions on Multimedia Computing, Communications, and Applications</em>, 20(5), 2024.</p><p class="paper-links"><a href="https://doi.org/10.1145/3640465" target="_blank" rel="noopener">Paper</a></p></div>
+          <article class="pub">
+            <a class="pub-image-link" href="assets/mkuo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mkuo.png" alt="MKUO project: original and annotated underwater organism images" decoding="async" referrerpolicy="no-referrer" ></a>
+            <div><h3 class="pub-title">An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks</h3><p class="authors"><strong>Jiafeng Huang</strong>, Tianjun Zhang, Shengjie Zhao, Lin Zhang, Yicong Zhou</p><p class="venue"><em>ACM Transactions on Multimedia Computing, Communications, and Applications</em>, 20(5), 2024.</p><p class="paper-links"><a href="https://doi.org/10.1145/3640465" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/" target="_blank" rel="noopener">Project</a></p><p class="image-caption"><span lang="en">Dataset samples · </span><span lang="zh">数据集样例 · </span><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/">Project page</a></p></div>
           </article>
         </div>
       </section>
