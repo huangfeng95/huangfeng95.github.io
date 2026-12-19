@@ -94,6 +94,11 @@
     .pub-title { font-size: 15px; line-height: 1.45; margin: 0 0 5px; font-weight: 600; }
     .authors { font-size: 13px; color: #444; margin: 3px 0; }
     .venue { font-size: 13px; color: #555; margin: 3px 0; }
+
+    .venue-ranks { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 4px; vertical-align: baseline; margin-left: 4px; }
+    .venue-rank { display: inline-block; padding: 0 5px; font-size: 11px; line-height: 1.55; border: 1px solid #d9dee2; border-radius: 3px; color: #555; background: #fafafa; white-space: nowrap; }
+    .venue-rank.high { color: #8b3131; border-color: #e9d4d4; background: #fbf6f6; font-weight: 600; }
+    .rank-note { margin: 9px 0 0; font-size: 11px; line-height: 1.55; color: #666; }
     .paper-links { font-size: 13px; margin-top: 5px; }
     .paper-links a { margin-right: 10px; }
     .funding-title { font-weight: 600; margin-bottom: 4px; }
@@ -155,7 +160,7 @@
           <p lang="en">I joined Shanghai University in July 2025. I received my undergraduate education in Software Engineering at Tongji University and pursued an integrated master's and doctoral program at the College of Computer Science and Technology, Tongji University, under the supervision of Prof. Shengjie Zhao and Prof. Lin Zhang. My research interests include embodied intelligence, robot learning, humanoid robotics, and robust robot perception.</p>
           <p lang="zh">我于2025年7月入职上海大学机电工程与自动化学院，同时任职于上大通用智能机器人研究院。本科就读于同济大学软件工程专业，硕博连读就读于同济大学计算机科学与技术学院，师从赵生捷教授和张林教授。研究兴趣包括具身智能、机器人学习、人形机器人及鲁棒机器人感知。</p>
           <p class="contact">
-            <a href="mailto:jiafenghuang@shu.edu.cn"><span lang="en">Email</span><span lang="zh">邮箱</span></a>
+            <a href="/cdn-cgi/l/email-protection#9af0f3fbfcfff4fdf2effbf4fddae9f2efb4fffeefb4f9f4"><span lang="en">Email</span><span lang="zh">邮箱</span></a>
             <a href="https://auto.shu.edu.cn/info/1351/84302.htm" target="_blank" rel="noopener"><span lang="en">University Profile</span><span lang="zh">学校主页</span></a>
             <a href="https://github.com/huangfeng95" target="_blank" rel="noopener">GitHub</a>
           </p>
@@ -195,7 +200,7 @@
             <div>
               <h3 class="pub-title">DP<sup>2</sup>-NeRF: Dual-Prior Probabilistic Neural Radiance Fields for Event-Guided Motion Deblurring</h3>
               <p class="authors"><strong>Jiafeng Huang<sup>*</sup></strong>, Wenzhen Jia, Shilong Dong<sup>*</sup>, Shengjie Zhao</p>
-              <p class="venue"><em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 3377–3385, 2026.</p>
+              <p class="venue"><em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 3377–3385, 2026. <span class="venue-ranks"><span class="venue-rank high" title="CCF recommended venue list, seventh edition (2026)">CCF-A</span></span></p>
               <p class="paper-links"><a href="https://doi.org/10.1145/3767308.3835591" target="_blank" rel="noopener">Paper</a><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noopener"><span lang="en">Conference Program</span><span lang="zh">会议日程</span></a></p><p class="image-caption">Figure 3 · Huang et al., ACM MM 2026 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
             </div>
           </article>
@@ -204,31 +209,33 @@
             <div>
               <h3 class="pub-title">MSFormer: Multi-Scale Transformer With Hierarchical and Local Awareness for Traffic Flow Prediction</h3>
               <p class="authors">Shilong Dong<sup>*</sup>, Shengjie Zhao, <strong>Jiafeng Huang<sup>*</sup></strong>, Kenan Ye, Wenzhen Jia</p>
-              <p class="venue"><em>IEEE Transactions on Intelligent Transportation Systems</em>, 27(8), 9065–9077, 2026.</p>
+              <p class="venue"><em>IEEE Transactions on Intelligent Transportation Systems</em>, 27(8), 9065–9077, 2026. <span class="venue-ranks"><span class="venue-rank" title="CCF recommended venue list, seventh edition (2026)">CCF-B</span> <span class="venue-rank" title="CAS journal ranking, March 2025 edition, broad category"><span lang="en">CAS Zone 2</span><span lang="zh">中科院2区</span></span> <span class="venue-rank" title="2026 Journal Citation Reports release (2025 data); best JIF quartile">JCR Q1</span></span></p>
               <p class="paper-links"><a href="https://doi.org/10.1109/TITS.2026.3697968" target="_blank" rel="noopener">Paper</a><a href="https://github.com/Ferris-W/MSFormer" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 2 · Dong et al., IEEE T-ITS 2026 · © IEEE</p>
             </div>
           </article>
           <article class="pub">
             <a class="pub-image-link" href="assets/simo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/simo.png" alt="SiMO: multimodal feature alignment and modality failures" decoding="async" referrerpolicy="no-referrer" ></a>
-            <div><h3 class="pub-title">SiMO: Single-Modality-Operable Multimodal Collaborative Perception</h3><p class="authors">Jiageng Wen, Shengjie Zhao, Bing Li, <strong>Jiafeng Huang</strong>, Kenan Ye, Hao Deng</p><p class="venue">International Conference on Learning Representations (ICLR), 2026.</p><p class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d426a28d152f162f2f1ef3c84c759183-Abstract-Conference.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2603.08240" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/dempsey-wen/SiMO" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 · Wen et al. · <a href="https://arxiv.org/html/2603.08240v1">arXiv</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div>
+            <div><h3 class="pub-title">SiMO: Single-Modality-Operable Multimodal Collaborative Perception</h3><p class="authors">Jiageng Wen, Shengjie Zhao, Bing Li, <strong>Jiafeng Huang</strong>, Kenan Ye, Hao Deng</p><p class="venue">International Conference on Learning Representations (ICLR), 2026. <span class="venue-ranks"><span class="venue-rank high" title="CCF recommended venue list, seventh edition (2026)">CCF-A</span></span></p><p class="paper-links"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/d426a28d152f162f2f1ef3c84c759183-Abstract-Conference.html" target="_blank" rel="noopener">Paper</a><a href="https://arxiv.org/abs/2603.08240" target="_blank" rel="noopener">arXiv</a><a href="https://github.com/dempsey-wen/SiMO" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 · Wen et al. · <a href="https://arxiv.org/html/2603.08240v1">arXiv</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div>
           </article>
           <article class="pub">
             <a class="pub-image-link" href="assets/e2-vins.jpg" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/e2-vins.jpg" alt="E²-VINS system overview, Figure 1" decoding="async" referrerpolicy="no-referrer" ></a>
-            <div><h3 class="pub-title">E²-VINS: An Event-Enhanced Visual–Inertial SLAM Scheme for Dynamic Environments</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Lin Zhang</p><p class="venue"><em>Applied Sciences</em>, 15(3), 1314, 2025.</p><p class="paper-links"><a href="https://doi.org/10.3390/app15031314" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/EE-VINS/EE-VINS.html" target="_blank" rel="noopener">Project</a><a href="https://github.com/huangfeng95/EE-VINS" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 from the published paper · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
+            <div><h3 class="pub-title">E²-VINS: An Event-Enhanced Visual–Inertial SLAM Scheme for Dynamic Environments</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Lin Zhang</p><p class="venue"><em>Applied Sciences</em>, 15(3), 1314, 2025. <span class="venue-ranks"><span class="venue-rank" title="CAS journal ranking, March 2025 edition, broad category"><span lang="en">CAS Zone 4</span><span lang="zh">中科院4区</span></span> <span class="venue-rank" title="2026 Journal Citation Reports release (2025 data); best JIF quartile">JCR Q2</span></span></p><p class="paper-links"><a href="https://doi.org/10.3390/app15031314" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/EE-VINS/EE-VINS.html" target="_blank" rel="noopener">Project</a><a href="https://github.com/huangfeng95/EE-VINS" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Figure 1 from the published paper · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></div>
           </article>
           <article class="pub">
             <a class="pub-image-link" href="assets/mf2former.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mf2former.png" alt="MF2former architecture, Figure 2" decoding="async" referrerpolicy="no-referrer" ></a>
-            <div><h3 class="pub-title">MF2former: Multi-Feature Fusion Transformer for Traffic Flow Prediction</h3><p class="authors">Zihan Zhang, Shengjie Zhao, Shilong Dong, <strong>Jiafeng Huang</strong>, Yuhang Wan, Wenzhen Jia, Hao Deng</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2025.</p><p class="paper-links"><a href="https://doi.org/10.1109/IJCNN64981.2025.11228834" target="_blank" rel="noopener">Paper</a></p><p class="image-caption">Figure 2 · Zhang et al., IJCNN 2025 · © IEEE</p></div>
+            <div><h3 class="pub-title">MF2former: Multi-Feature Fusion Transformer for Traffic Flow Prediction</h3><p class="authors">Zihan Zhang, Shengjie Zhao, Shilong Dong, <strong>Jiafeng Huang</strong>, Yuhang Wan, Wenzhen Jia, Hao Deng</p><p class="venue">International Joint Conference on Neural Networks (IJCNN), 2025. <span class="venue-ranks"><span class="venue-rank" title="CCF recommended venue list, seventh edition (2026)">CCF-C</span></span></p><p class="paper-links"><a href="https://doi.org/10.1109/IJCNN64981.2025.11228834" target="_blank" rel="noopener">Paper</a></p><p class="image-caption">Figure 2 · Zhang et al., IJCNN 2025 · © IEEE</p></div>
           </article>
           <article class="pub">
             <a class="pub-image-link" href="assets/mc-veo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mc-veo.png" alt="MC-VEO published depth visualization" decoding="async" referrerpolicy="no-referrer" ></a>
-            <div><h3 class="pub-title">MC-VEO: A Visual-Event Odometry With Accurate 6-DoF Motion Compensation</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Tianjun Zhang, Lin Zhang</p><p class="venue"><em>IEEE Transactions on Intelligent Vehicles</em>, 9(1), 1756–1767, 2024.</p><p class="paper-links"><a href="https://doi.org/10.1109/TIV.2023.3323378" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MC-VEO/MC-VEO.html" target="_blank" rel="noopener">Project &amp; Demo</a><a href="https://github.com/huangfeng95/mc-veo-buildconf" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Published result image · Source: project page</p></div>
+            <div><h3 class="pub-title">MC-VEO: A Visual-Event Odometry With Accurate 6-DoF Motion Compensation</h3><p class="authors"><strong>Jiafeng Huang</strong>, Shengjie Zhao, Tianjun Zhang, Lin Zhang</p><p class="venue"><em>IEEE Transactions on Intelligent Vehicles</em>, 9(1), 1756–1767, 2024. <span class="venue-ranks"><span class="venue-rank high" title="CAS journal ranking, March 2025 edition, broad category"><span lang="en">CAS Zone 1</span><span lang="zh">中科院1区</span></span> <span class="venue-rank" title="2025 Journal Citation Reports release (2024 data); historical quartile"><span lang="en">JCR Q1 (2025 ed.)</span><span lang="zh">JCR Q1（2025发布版）</span></span></span></p><p class="paper-links"><a href="https://doi.org/10.1109/TIV.2023.3323378" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MC-VEO/MC-VEO.html" target="_blank" rel="noopener">Project &amp; Demo</a><a href="https://github.com/huangfeng95/mc-veo-buildconf" target="_blank" rel="noopener">Code</a></p><p class="image-caption">Published result image · Source: project page</p></div>
           </article>
           <article class="pub">
             <a class="pub-image-link" href="assets/mkuo.png" title="Open full-size figure" target="_blank" rel="noopener"><img class="pub-image" src="assets/mkuo.png" alt="MKUO project: original and annotated underwater organism images" decoding="async" referrerpolicy="no-referrer" ></a>
-            <div><h3 class="pub-title">An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks</h3><p class="authors"><strong>Jiafeng Huang</strong>, Tianjun Zhang, Shengjie Zhao, Lin Zhang, Yicong Zhou</p><p class="venue"><em>ACM Transactions on Multimedia Computing, Communications, and Applications</em>, 20(5), 2024.</p><p class="paper-links"><a href="https://doi.org/10.1145/3640465" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/" target="_blank" rel="noopener">Project</a></p><p class="image-caption"><span lang="en">Dataset samples · </span><span lang="zh">数据集样例 · </span><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/">Project page</a></p></div>
+            <div><h3 class="pub-title">An Underwater Organism Image Dataset and a Lightweight Module Designed for Object Detection Networks</h3><p class="authors"><strong>Jiafeng Huang</strong>, Tianjun Zhang, Shengjie Zhao, Lin Zhang, Yicong Zhou</p><p class="venue"><em>ACM Transactions on Multimedia Computing, Communications, and Applications</em>, 20(5), 2024. <span class="venue-ranks"><span class="venue-rank" title="CCF recommended venue list, seventh edition (2026)">CCF-B</span> <span class="venue-rank" title="CAS journal ranking, March 2025 edition, broad category"><span lang="en">CAS Zone 3</span><span lang="zh">中科院3区</span></span> <span class="venue-rank" title="2026 Journal Citation Reports release (2025 data); best JIF quartile">JCR Q1</span></span></p><p class="paper-links"><a href="https://doi.org/10.1145/3640465" target="_blank" rel="noopener">Paper</a><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/" target="_blank" rel="noopener">Project</a></p><p class="image-caption"><span lang="en">Dataset samples · </span><span lang="zh">数据集样例 · </span><a href="https://cslinzhang.github.io/MKUO-and-Sparse-Ghost-Module/">Project page</a></p></div>
           </article>
         </div>
+        <p class="rank-note" lang="en">Venue classifications: <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener">CCF (2026, 7th edition)</a>; CAS (March 2025, broad categories); <a href="https://clarivate.com/news/clarivate-releases-journal-citation-reports-2026/" target="_blank" rel="noopener">JCR (2026 release, best JIF quartile)</a>, except T-IV (2025 release, 2024 data). Rankings refer to venues, not individual papers.</p>
+        <p class="rank-note" lang="zh">刊物评级依据：<a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener">CCF 2026 年第七版</a>；中科院 2025 年 3 月版大类分区；<a href="https://clarivate.com/news/clarivate-releases-journal-citation-reports-2026/" target="_blank" rel="noopener">JCR 2026 年发布版（最佳 JIF 分区）</a>，T-IV 使用 2025 年发布版（2024 年数据）。评级针对刊物或会议，不代表单篇论文评价。</p>
       </section>
 
       <section id="patents">
@@ -283,14 +290,14 @@
           <p lang="zh">欢迎对机器人与人工智能有浓厚兴趣、愿意刻苦钻研、具备自主学习能力的同学加入 PATH 课题组。欢迎通过邮件介绍个人背景和研究兴趣，并附上个人简历（如有）。</p>
           <p lang="en">Admission requirements and available positions are subject to Shanghai University’s official policies.</p>
           <p lang="zh">具体招生资格与名额以上海大学官方公布为准。</p>
-          <p><a href="mailto:jiafenghuang@shu.edu.cn">jiafenghuang@shu.edu.cn</a></p>
+          <p><a href="/cdn-cgi/l/email-protection#294340484f4c474e415c48474e695a415c074c4d5c074a47"><span class="__cf_email__" data-cfemail="711b181017141f161904101f16310219045f1415045f121f">[email&#160;protected]</span></a></p>
         </div>
       </section>
     </main>
 
     <footer>© Jiafeng Huang · Shanghai University · PATH Research Group</footer>
   </div>
-  <script>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
     const languageButton = document.getElementById('language');
     function setLanguage(language) {
       document.body.className = language;
@@ -308,5 +315,7 @@
       try { history.replaceState(null, '', url); } catch (_) { /* Local-file previews still switch language. */ }
     });
   </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"7939e04a4baf43c8b86a560f74aac60e","spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"be6a041ea7294a6ba5559319144e942f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
